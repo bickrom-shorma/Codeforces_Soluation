@@ -18,6 +18,7 @@ Solutions are organized by Codeforces problem rating.
 ```text
 Codeforces-Solutions/
 │
+├── Sheet-1/
 ├── 800/
 ├── 900/
 ├── 1000/
